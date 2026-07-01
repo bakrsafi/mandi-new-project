@@ -1,0 +1,3300 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مندي تنور و حطب</title>
+    <meta name="description" content="مطعم تنور وحطب يقدم أشهى أطباق المندي والمأكولات السورية والعربية الأصيلة في دمشق. مندي، منسف، فريكة، بخاري، مدفون، مقلوبة، كبة، يبرق وولائم عربية بطعم فاخر وجودة عالية.">
+
+    <meta name="keywords" content="
+    مطعم تنور وحطب,
+    مندي دمشق,
+    مطعم مندي في دمشق,
+    مطعم سوري,
+    مندي دجاج,
+    مندي لحم,
+    مندي خاروف,
+    منسف اردني,
+    فريكة,
+    بخاري,
+    مدفون,
+    مضغوط,
+    برياني,
+    مقلوبة,
+    كبة سورية,
+    يبرق,
+    محاشي,
+    شيشبرك,
+    مطاعم دمشق,
+    مطاعم سورية,
+    ولائم دمشق
+    ">
+
+    <meta name="author" content="Tanor W Hatab">
+
+    <meta name="robots" content="index, follow">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#8B4513">
+
+    <link rel="canonical" href="https://tanorwhatab.com/">
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="{% static 'images/logo.png' %}">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="restaurant">
+    <meta property="og:url" content="https://tanorwhatab.com/">
+    <meta property="og:title" content="مطعم تنور وحطب | أفضل مطعم مندي ومأكولات سورية في دمشق">
+    <meta property="og:description" content="أشهى أطباق المندي والمأكولات السورية الأصيلة في دمشق مع خدمة ولائم ودليفري يومي.">
+    <meta property="og:image" content="https://tanorwhatab.com/static/images/logo.png">
+    <meta property="og:locale" content="ar_SY">
+    <meta property="og:site_name" content="مطعم تنور وحطب">
+
+    <!-- Instagram / Social -->
+    <meta property="article:publisher" content="https://www.facebook.com/TanorwHatab">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="مطعم تنور وحطب">
+    <meta name="twitter:description" content="مطعم سوري متخصص بالمندي والطبخ العربي الأصيل في دمشق.">
+    <meta name="twitter:image" content="https://tanorwhatab.com/static/images/logo.png">
+
+    <!-- SOCIAL LINKS -->
+    <link rel="me" href="https://www.facebook.com/TanorwHatab">
+    <link rel="me" href="https://www.instagram.com/tanorhatab">
+
+    <!-- Font Awesome & Site CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "مطعم تنور وحطب",
+      "image": "https://tanorwhatab.com/static/images/logo.png",
+      "url": "https://tanorwhatab.com/",
+      "telephone": "+963981237131",
+      "servesCuisine": [
+        "Syrian",
+        "Middle Eastern",
+        "Arabic"
+      ],
+      "priceRange": "$$",
+      "acceptsReservations": true,
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Damascus",
+        "addressCountry": "SY"
+      },
+      "sameAs": [
+        "https://www.facebook.com/TanorwHatab",
+        "https://www.instagram.com/tanorhatab",
+        "https://wa.me/963981237131"
+      ],
+      "hasMenu": "https://tanorwhatab.com/",
+      "keywords": [
+        "مندي",
+        "منسف",
+        "فريكة",
+        "بخاري",
+        "مدفون",
+        "كبة",
+        "مقلوبة",
+        "يبرق",
+        "محاشي"
+      ]
+    }
+    </script>
+    <link rel="icon" href="{% static 'images/logo.ico' %}">
+    <style>
+      /* ==========================================================================
+       SILK ROAD MODERNISM — Modern Syrian Heritage Design System
+       
+       Design Philosophy:
+       This design draws from the rich visual heritage of Damascus and the Levant.
+       Syrian geometric patterns (arabesque) are abstracted and used as subtle 
+       watermarks. The warm sand background (#FFFAF3) evokes the desert trade 
+       routes, while saffron orange (#F58120) represents the precious spices 
+       that traveled the Silk Road. Typography pairs royal Amiri serif with 
+       the precision of IBM Plex Sans Arabic for a blend of heritage and modernity.
+    ========================================================================== */
+
+      /* ── I. DESIGN TOKENS ── */
+      :root {
+        /* Syrian Heritage Color Palette */
+        --saffron: #f58120; /* Primary — Mandi spice saffron */
+        --saffron-dark: #d96e10; /* Saffron deepened for hover */
+        --saffron-glow: rgba(245, 129, 32, 0.25); /* Button glow effect */
+        --saffron-mist: rgba(245, 129, 32, 0.06); /* Subtle accent bg */
+        --charcoal: #2d3436; /* Premium text color */
+        --charcoal-soft: #4a4e50; /* Secondary text */
+        --stone: #7b8794; /* Tertiary / muted text */
+        --sand: #fffaf3; /* Warm creamy sand background */
+        --sand-deep: #fff5e8; /* Slightly deeper sand */
+        --ivory: #ffffff; /* Card surfaces */
+        --silk: #f0ebe3; /* Dividers — like aged silk */
+        --ink: #111111; /* Maximum contrast ink */
+        --overlay-dark: rgba(17, 17, 17, 0.65);
+        --overlay-light: rgba(255, 250, 243, 0.88);
+
+        /* Typography — single system font for faster load */
+        --font-heritage: "Segoe UI", "Arial", "Tahoma", sans-serif;
+        --font-modern: "Segoe UI", "Arial", "Tahoma", sans-serif;
+
+        /* Fluid Type Scale */
+        --fs-display: clamp(3rem, 7vw, 6rem);
+        --fs-h1: clamp(2.2rem, 4.5vw, 3.6rem);
+        --fs-h2: clamp(1.7rem, 3vw, 2.6rem);
+        --fs-h3: clamp(1.15rem, 1.6vw, 1.4rem);
+        --fs-body: clamp(0.92rem, 1.1vw, 1.02rem);
+        --fs-small: clamp(0.8rem, 0.95vw, 0.9rem);
+        --fs-caption: 0.75rem;
+        --fs-micro: 0.68rem;
+
+        /* Spacing Scale */
+        --sp-1: 4px;
+        --sp-2: 8px;
+        --sp-3: 12px;
+        --sp-4: 16px;
+        --sp-5: 24px;
+        --sp-6: 32px;
+        --sp-7: 48px;
+        --sp-8: 64px;
+        --sp-9: 96px;
+        --sp-10: 128px;
+        --sp-11: 180px;
+
+        /* Layout */
+        --container-max: 1200px;
+        --container-narrow: 840px;
+        --header-h: 70px;
+
+        /* Shadows — Ultra subtle, warm-toned */
+        --shadow-float: 0 8px 32px rgba(45, 52, 54, 0.06);
+        --shadow-hover: 0 16px 48px rgba(45, 52, 54, 0.1);
+        --shadow-card: 0 2px 12px rgba(45, 52, 54, 0.04);
+        --shadow-modal: 0 32px 80px rgba(17, 17, 17, 0.18);
+        --shadow-glow: 0 0 0 4px var(--saffron-glow);
+
+        /* Motion */
+        --ease-silk: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+        --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+        --dur-fast: 0.2s;
+        --dur-med: 0.4s;
+        --dur-slow: 0.7s;
+        --dur-dramatic: 1s;
+
+        /* Geometry */
+        --radius-sm: 6px;
+        --radius-md: 12px;
+        --radius-lg: 20px;
+        --radius-full: 999px;
+      }
+
+      /* ── II. SYRIAN GEOMETRIC PATTERN (SVG as CSS background) ──
+       This pattern is inspired by traditional Damascene arabesque geometry.
+       Eight-pointed stars and interlocking lines represent the infinite 
+       nature of Islamic geometric art. Used at very low opacity (3-5%) 
+       as a cultural watermark that doesn't compete with content. */
+
+      .pattern-bg {
+        position: relative;
+      }
+
+      .pattern-bg::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: 0.03;
+        background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%232D3436' stroke-width='0.5'%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Cpath d='M40 10L70 40L40 70L10 40Z'/%3E%3Cpath d='M40 20L60 40L40 60L20 40Z'/%3E%3Cpath d='M0 0L40 40L0 80'/%3E%3Cpath d='M80 0L40 40L80 80'/%3E%3Cpath d='M20 0L40 20L60 0'/%3E%3Cpath d='M20 80L40 60L60 80'/%3E%3Cpath d='M0 20L20 40L0 60'/%3E%3Cpath d='M80 20L60 40L80 60'/%3E%3C/g%3E%3C/svg%3E");
+        background-size: 80px 80px;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      /* Pattern variant for darker sections */
+      .pattern-bg--light::before {
+        opacity: 0.025;
+        background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23F58120' stroke-width='0.5'%3E%3Cpath d='M40 0L80 40L40 80L0 40Z'/%3E%3Cpath d='M40 10L70 40L40 70L10 40Z'/%3E%3Cpath d='M40 20L60 40L40 60L20 40Z'/%3E%3Cpath d='M0 0L40 40L0 80'/%3E%3Cpath d='M80 0L40 40L80 80'/%3E%3C/g%3E%3C/svg%3E");
+      }
+
+      /* ── III. RESET & FOUNDATION ── */
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      body {
+        font-family: var(--font-modern);
+        font-size: var(--fs-body);
+        font-weight: 400;
+        line-height: 1.75;
+        color: var(--charcoal-soft);
+        background: var(--sand);
+        overflow-x: hidden;
+        -webkit-font-smoosolidg: antialiased;
+        -moz-osx-font-smoosolidg: grayscale;
+      }
+
+      img {
+        max-width: 100%;
+        display: block;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      ul {
+        list-style: none;
+      }
+      button {
+        border: none;
+        background: none;
+        cursor: pointer;
+        font-family: inherit;
+      }
+      input,
+      textarea {
+        font-family: inherit;
+        border: none;
+        outline: none;
+      }
+
+      ::selection {
+        background: var(--saffron);
+        color: var(--ivory);
+      }
+
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--sand);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--silk);
+        border-radius: 10px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--stone);
+      }
+
+      /* ── IV. LAYOUT UTILITIES ── */
+      .container {
+        max-width: var(--container-max);
+        margin: 0 auto;
+        padding: 0 var(--sp-5);
+      }
+
+      .container--narrow {
+        max-width: var(--container-narrow);
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+      }
+
+      /* ── Damascene Divider ──
+       Inspired by the ornamental line work found in Syrian manuscripts.
+       A solid line with a small diamond or dot motif at center. */
+      .damascene-divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--sp-4);
+        margin: var(--sp-5) 0;
+      }
+
+      .damascene-divider__line {
+        flex: 1;
+        max-width: 60px;
+        height: 1px;
+        background: var(--saffron);
+        opacity: 0.4;
+      }
+
+      .damascene-divider__dot {
+        width: 6px;
+        height: 6px;
+        background: var(--saffron);
+        transform: rotate(45deg);
+        opacity: 0.6;
+        flex-shrink: 0;
+      }
+
+      /* Center variant */
+      .damascene-divider--center {
+        justify-content: center;
+      }
+
+      .damascene-divider--wide .damascene-divider__line {
+        max-width: 100px;
+      }
+
+      /* ── V. PRELOADER ──
+       A refined loading state with the brand mark and a solid 
+       animated line, evoking the patience of traditional cooking. */
+      .preloader {
+        position: fixed;
+        inset: 0;
+        background: var(--sand);
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: var(--sp-5);
+        transition:
+          opacity 0.8s var(--ease-silk),
+          visibility 0.8s;
+      }
+
+      .preloader.is-hidden {
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+      }
+
+     .preloader__brand {
+        width: 100px;
+        height: auto;
+        display: block;
+      }
+
+      .preloader__tagline {
+        font-size: var(--fs-micro);
+        color: var(--stone);
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+      }
+
+      .preloader__bar {
+        width: 140px;
+        height: 1px;
+        background: var(--silk);
+        position: relative;
+        overflow: hidden;
+        margin-top: var(--sp-2);
+      }
+
+      .preloader__bar::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 40%;
+        height: 100%;
+        background: var(--saffron);
+        animation: preloaderSlide 1.2s var(--ease-silk) infinite;
+      }
+
+      @keyframes preloaderSlide {
+        0% {
+          transform: translateX(100%);
+        }
+        100% {
+          transform: translateX(-350%);
+        }
+      }
+
+      /* ── VI. HEADER — Glassmorphism Navigation ──
+       The header transitions from transparent to a frosted glass 
+       effect on scroll, a modern technique that maintains visual 
+       connection with the content beneath while ensuring readability. */
+      .header {
+        position: fixed;
+        top: 0;
+        right: 0;
+        left: 0;
+        height: var(--header-h);
+        z-index: 500;
+        transition: all var(--dur-med) var(--ease-silk);
+      }
+
+      .header.is-scrolled {
+        background: rgba(255, 250, 243, 0.82);
+        backdrop-filter: blur(20px) saturate(1.2);
+        -webkit-backdrop-filter: blur(20px) saturate(1.2);
+        box-shadow: 0 1px 0 rgba(240, 235, 227, 0.8);
+      }
+
+      .header__inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 100%;
+      }
+
+      .header__logo {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-3);
+        font-family: var(--font-heritage);
+        font-size: 1.2rem;
+        font-weight: 500;
+        color: var(--charcoal);
+        letter-spacing: -0.02em;
+      }
+
+      .header__logo-icon {
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      /* Geometric logo mark inspired by 8-pointed star */
+      .header__logo-icon::before {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        border: 1.5px solid var(--saffron);
+        transform: rotate(45deg);
+      }
+
+      .header__logo-icon::after {
+        content: "";
+        position: absolute;
+        width: 20px;
+        height: 20px;
+        border: 1.5px solid var(--saffron);
+        opacity: 0.4;
+      }
+
+      .header__nav {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-7);
+      }
+
+      .header__link {
+        font-size: var(--fs-small);
+        font-weight: 500;
+        color: var(--charcoal-soft);
+        letter-spacing: 0.06em;
+        position: relative;
+        padding: var(--sp-1) 0;
+        transition:
+          color var(--dur-fast),
+          letter-spacing var(--dur-med) var(--ease-expo);
+      }
+
+      .header__link::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        right: 0;
+        width: 0;
+        height: 1.5px;
+        background: var(--saffron);
+        transition: width var(--dur-med) var(--ease-expo);
+      }
+
+      .header__link:hover,
+      .header__link.is-active {
+        color: var(--charcoal);
+        letter-spacing: 0.09em;
+      }
+
+      .header__link:hover::after,
+      .header__link.is-active::after {
+        width: 100%;
+      }
+
+      .header__cta {
+        font-size: var(--fs-small);
+        font-weight: 600;
+        color: var(--saffron);
+        padding: 8px 20px;
+        border: 1.5px solid var(--saffron);
+        border-radius: var(--radius-full);
+        transition: all var(--dur-fast);
+      }
+
+      .header__cta:hover {
+        background: var(--saffron);
+        color: var(--ivory);
+        box-shadow: var(--shadow-glow);
+      }
+
+      /* Hamburger — solid elegant lines */
+      .header__burger {
+        display: none;
+        width: 26px;
+        height: 18px;
+        position: relative;
+        z-index: 600;
+      }
+
+      .header__burger span {
+        position: absolute;
+        right: 0;
+        width: 100%;
+        height: 1.5px;
+        background: var(--charcoal);
+        transition: all var(--dur-med) var(--ease-expo);
+        transform-origin: center;
+      }
+
+      .header__burger span:nth-child(1) {
+        top: 0;
+      }
+      .header__burger span:nth-child(2) {
+        top: 50%;
+        transform: translateY(-50%);
+        width: 65%;
+      }
+      .header__burger span:nth-child(3) {
+        bottom: 0;
+        width: 40%;
+      }
+
+      .header__burger.is-active span:nth-child(1) {
+        top: 50%;
+        transform: translateY(-50%) rotate(45deg);
+      }
+      .header__burger.is-active span:nth-child(2) {
+        opacity: 0;
+        width: 0;
+      }
+      .header__burger.is-active span:nth-child(3) {
+        bottom: auto;
+        top: 50%;
+        width: 100%;
+        transform: translateY(-50%) rotate(-45deg);
+      }
+
+      /* ── VII. MOBILE DRAWER ── */
+      .drawer-overlay {
+        position: fixed;
+        inset: 0;
+        background: var(--overlay-dark);
+        z-index: 550;
+        opacity: 0;
+        visibility: hidden;
+        transition: all var(--dur-med);
+      }
+
+      .drawer-overlay.is-visible {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .drawer {
+        position: fixed;
+        top: 0;
+        right: -360px;
+        width: 340px;
+        height: 100vh;
+        height: 100dvh;
+        background: var(--sand);
+        z-index: 560;
+        padding: var(--sp-10) var(--sp-7) var(--sp-7);
+        display: flex;
+        flex-direction: column;
+        transition: right var(--dur-slow) var(--ease-expo);
+      }
+
+      .drawer.is-open {
+        right: 0;
+      }
+
+      .drawer__links {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .drawer__link {
+        font-family: var(--font-heritage);
+        font-size: 1.6rem;
+        color: var(--charcoal);
+        padding: var(--sp-4) 0;
+        border-bottom: 1px solid var(--silk);
+        transition:
+          color var(--dur-fast),
+          padding-right var(--dur-med) var(--ease-expo);
+      }
+
+      .drawer__link:hover {
+        color: var(--saffron);
+        padding-right: var(--sp-4);
+      }
+
+      .drawer__bottom {
+        margin-top: auto;
+        padding-top: var(--sp-6);
+        border-top: 1px solid var(--silk);
+      }
+
+      .drawer__bottom-text {
+        font-size: var(--fs-micro);
+        color: var(--stone);
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        line-height: 1.8;
+      }
+
+      /* ── VIII. HERO — Cinematic Storytelling ──
+       The hero uses an asymmetric layout where the image "floats" 
+       with a slight rotation and offset, reminiscent of old 
+       photographs displayed in a Damascus parlor. */
+      .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        position: relative;
+        overflow: hidden;
+        padding: var(--sp-10) 0;
+        padding-top: calc(var(--header-h) + var(--sp-8));
+      }
+
+      .hero__inner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--sp-8);
+        align-items: center;
+      }
+
+      .hero__content {
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero__eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--sp-3);
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-6);
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .hero__eyebrow i {
+        font-size: 0.55rem;
+      }
+
+      .hero__title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-display);
+        font-weight: 700;
+        color: var(--charcoal);
+        line-height: 1.1;
+        letter-spacing: -0.02em;
+        margin-bottom: var(--sp-5);
+        opacity: 0;
+        transform: translateY(30px);
+      }
+
+      .hero__title em {
+        font-style: italic;
+        color: var(--saffron);
+        display: inline-block;
+      }
+
+      .hero__subtitle {
+        font-size: clamp(1rem, 1.3vw, 1.15rem);
+        font-weight: 300;
+        color: var(--stone);
+        line-height: 1.85;
+        max-width: 440px;
+        margin-bottom: var(--sp-7);
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .hero__actions {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-5);
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      /* Primary CTA with Saffron Glow */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: var(--sp-3);
+        font-size: var(--fs-small);
+        font-weight: 600;
+        letter-spacing: 0.04em;
+        padding: 14px 32px;
+        border-radius: var(--radius-full);
+        transition: all var(--dur-fast) var(--ease-silk);
+      }
+
+      .btn--saffron {
+        background: var(--saffron);
+        color: var(--ivory);
+      }
+
+      .btn--saffron:hover {
+        background: var(--saffron-dark);
+        box-shadow: var(--shadow-glow);
+        transform: translateY(-2px);
+      }
+
+      .btn--saffron:active {
+        transform: translateY(0);
+        box-shadow: 0 0 0 6px var(--saffron-glow);
+      }
+
+      .btn--ghost {
+        background: transparent;
+        color: var(--charcoal);
+        border: 1.5px solid var(--silk);
+      }
+
+      .btn--ghost:hover {
+        border-color: var(--charcoal);
+        transform: translateY(-2px);
+      }
+
+      .btn i {
+        font-size: 0.75rem;
+      }
+
+      /* Hero Visual — Asymmetric Staggered Images */
+      .hero__visual {
+        position: relative;
+        z-index: 1;
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      .hero__image-main {
+        width: 85%;
+        aspect-ratio: 3 / 4;
+        object-fit: cover;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-hover);
+        margin-right: auto;
+        position: relative;
+        z-index: 2;
+      }
+
+      .hero__image-float {
+        position: absolute;
+        bottom: -40px;
+        left: -30px;
+        width: 50%;
+        aspect-ratio: 1;
+        object-fit: cover;
+        border-radius: var(--radius-md);
+        box-shadow: var(--shadow-float);
+        border: 5px solid var(--sand);
+        z-index: 3;
+        transform: rotate(-3deg);
+      }
+
+      /* Decorative geometric accent behind hero images */
+      .hero__geo-accent {
+        position: absolute;
+        top: -20px;
+        left: 20px;
+        width: 120px;
+        height: 120px;
+        border: 1.5px solid var(--saffron);
+        opacity: 0.12;
+        transform: rotate(45deg);
+        z-index: 0;
+      }
+
+      .hero__geo-accent::before {
+        content: "";
+        position: absolute;
+        inset: 15px;
+        border: 1px solid var(--saffron);
+      }
+
+      /* Hero stats bar */
+      .hero__stats {
+        display: flex;
+        gap: var(--sp-8);
+        margin-top: var(--sp-8);
+        padding-top: var(--sp-6);
+        border-top: 1px solid var(--silk);
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      .hero__stat-num {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h2);
+        font-weight: 700;
+        color: var(--charcoal);
+        line-height: 1;
+      }
+
+      .hero__stat-label {
+        font-size: var(--fs-micro);
+        color: var(--stone);
+        letter-spacing: 0.1em;
+        margin-top: var(--sp-1);
+      }
+
+      /* ── IX. STORY SECTION — Damascene Editorial ──
+       The asymmetric grid and staggered images create an editorial 
+       magazine feel, while the content tells the brand's origin story 
+       rooted in Syrian culinary traditions. */
+      .story {
+        padding: var(--sp-11) 0;
+        position: relative;
+      }
+
+      .story__inner {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: var(--sp-9);
+        align-items: center;
+      }
+
+      /* Asymmetric image grid — Damascene style */
+      .story__gallery {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto auto;
+        gap: var(--sp-4);
+        position: relative;
+      }
+
+      .story__img {
+        border-radius: var(--radius-md);
+        object-fit: cover;
+        width: 100%;
+        transition:
+          opacity .3s ease,
+          transform .3s ease;
+      }
+
+      .story__img:hover {
+        transform: scale(1.02);
+      }
+
+      .story__img--tall {
+        grid-row: 1 / 3;
+        height: 100%;
+        min-height: 420px;
+      }
+
+      .story__img--top {
+        aspect-ratio: 4 / 3;
+      }
+
+      .story__img--bottom {
+        aspect-ratio: 4 / 3;
+      }
+
+      .story__text {
+        padding-left: var(--sp-7);
+      }
+
+      .story__eyebrow {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-4);
+      }
+
+      .story__heading {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h1);
+        font-weight: 700;
+        color: var(--charcoal);
+        line-height: 1.15;
+        margin-bottom: var(--sp-5);
+      }
+
+      .story__heading em {
+        font-style: italic;
+        color: var(--saffron);
+      }
+
+      .story__body {
+        font-size: var(--fs-body);
+        color: var(--charcoal-soft);
+        line-height: 1.85;
+        margin-bottom: var(--sp-5);
+      }
+
+      .story__signature {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-4);
+        margin-top: var(--sp-7);
+        padding-top: var(--sp-6);
+        border-top: 1px solid var(--silk);
+      }
+
+      .story__sig-avatar {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--silk);
+      }
+
+      .story__sig-name {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h3);
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+
+      .story__sig-title {
+        font-size: var(--fs-caption);
+        color: var(--stone);
+        letter-spacing: 0.08em;
+      }
+
+      /* ── X. FEATURES — Silk Road Values ── */
+      .values {
+        padding: var(--sp-9) 0;
+        background: var(--ivory);
+        position: relative;
+      }
+
+      .values__header {
+        text-align: center;
+        margin-bottom: var(--sp-8);
+      }
+
+      .values__eyebrow {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-3);
+      }
+
+      .values__title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h2);
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+
+      .values__grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: var(--sp-6);
+      }
+
+      .value-card {
+        text-align: center;
+        padding: var(--sp-7) var(--sp-5);
+        border-radius: var(--radius-md);
+        background: var(--sand);
+        transition:
+          transform var(--dur-med) var(--ease-expo),
+          box-shadow var(--dur-med);
+        position: relative;
+        overflow: hidden;
+      }
+
+      /* Soft Float animation on hover */
+      .value-card:hover {
+        transform: translateY(-6px);
+        box-shadow: var(--shadow-float);
+      }
+
+      .value-card__icon {
+        width: 56px;
+        height: 56px;
+        margin: 0 auto var(--sp-5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--saffron-mist);
+        border-radius: var(--radius-md);
+        color: var(--saffron);
+        font-size: 1.2rem;
+        transition: transform var(--dur-med) var(--ease-bounce);
+      }
+
+      .value-card:hover .value-card__icon {
+        transform: scale(1.08) rotate(-3deg);
+      }
+
+      .value-card__title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h3);
+        font-weight: 700;
+        color: var(--charcoal);
+        margin-bottom: var(--sp-2);
+      }
+
+      .value-card__desc {
+        font-size: var(--fs-small);
+        color: var(--stone);
+        line-height: 1.6;
+      }
+
+      /* ── XI. MENU SECTION — The Core ── */
+      .menu-section {
+        padding: var(--sp-11) 0;
+        position: relative;
+      }
+
+      .menu-section__header {
+        text-align: center;
+        margin-bottom: var(--sp-8);
+      }
+
+      .menu-section__eyebrow {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-3);
+      }
+
+      .menu-section__title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h1);
+        font-weight: 700;
+        color: var(--charcoal);
+        margin-bottom: var(--sp-3);
+      }
+
+      .menu-section__subtitle {
+        font-size: var(--fs-body);
+        color: var(--stone);
+        max-width: 480px;
+        margin: 0 auto;
+      }
+
+      /* Controls Bar */
+      .menu-controls {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: var(--sp-7);
+        gap: var(--sp-5);
+        flex-wrap: wrap;
+      }
+
+      /* Text-only filter tabs — minimal, underline-based */
+      .menu-tabs {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-6);
+        flex-wrap: wrap;
+      }
+
+      .menu-tab {
+        font-size: var(--fs-small);
+        font-weight: 500;
+        color: var(--stone);
+        letter-spacing: 0.05em;
+        padding: var(--sp-2) 0;
+        position: relative;
+        transition: color var(--dur-fast);
+      }
+
+      .menu-tab::after {
+        content: "";
+        position: absolute;
+        bottom: -2px;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background: var(--saffron);
+        border-radius: var(--radius-full);
+        transition: width var(--dur-med) var(--ease-expo);
+      }
+
+      .menu-tab:hover {
+        color: var(--charcoal);
+      }
+      .menu-tab.is-active {
+        color: var(--charcoal);
+        font-weight: 600;
+      }
+      .menu-tab.is-active::after {
+        width: 100%;
+      }
+
+      /* Search input — clean underline style */
+      .menu-search {
+        position: relative;
+        width: 240px;
+      }
+
+      .menu-search__input {
+        width: 100%;
+        padding: 10px 32px 10px 0;
+        font-size: var(--fs-small);
+        color: var(--charcoal);
+        background: transparent;
+        border-bottom: 1.5px solid var(--silk);
+        transition: border-color var(--dur-fast);
+      }
+
+      .menu-search__input::placeholder {
+        color: var(--stone);
+        opacity: 0.6;
+      }
+      .menu-search__input:focus {
+        border-color: var(--saffron);
+      }
+
+      .menu-search__icon {
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        color: var(--stone);
+        font-size: 0.8rem;
+        pointer-events: none;
+      }
+
+      /* Food Card Grid */
+      .menu-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--sp-5);
+      }
+
+      /* Empty State */
+      .menu-empty {
+        grid-column: 1 / -1;
+        text-align: center;
+        padding: var(--sp-10) var(--sp-5);
+      }
+
+      .menu-empty__icon {
+        font-size: 2.5rem;
+        color: var(--silk);
+        margin-bottom: var(--sp-4);
+      }
+
+      .menu-empty__text {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h3);
+        color: var(--stone);
+      }
+
+      /* Food Card — Focus on Steam & Texture */
+      .food-card {
+        background: var(--ivory);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+        cursor: pointer;
+        transition:
+          transform var(--dur-med) var(--ease-expo),
+          box-shadow var(--dur-med);
+        position: relative;
+      }
+
+      /* Soft Float on hover */
+      .food-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-hover);
+      }
+
+      .food-card__visual {
+        position: relative;
+        aspect-ratio: 4 / 4.5;
+        overflow: hidden;
+      }
+
+      .food-card__visual img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition:
+          opacity .3s ease,
+          transform .3s ease;
+      }
+
+      .food-card:hover .food-card__visual img {
+        transform: scale(1.08);
+      }
+
+      /* Steam overlay on image — evokes warmth */
+      .food-card__steam {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        height: 60%;
+
+        pointer-events: none;
+      }
+
+      .food-card__tag {
+        position: absolute;
+        top: var(--sp-4);
+        right: var(--sp-4);
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        background: var(--ivory);
+        padding: 4px 12px;
+        border-radius: var(--radius-full);
+        box-shadow: var(--shadow-card);
+      }
+
+      .food-card__body {
+        padding: var(--sp-5);
+      }
+
+      .food-card__category {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--stone);
+        margin-bottom: var(--sp-2);
+      }
+
+      .food-card__name {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h3);
+        font-weight: 700;
+        color: var(--charcoal);
+        line-height: 1.35;
+        margin-bottom: var(--sp-2);
+      }
+
+      .food-card__desc {
+        font-size: var(--fs-small);
+        color: var(--stone);
+        line-height: 1.6;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        margin-bottom: var(--sp-4);
+      }
+
+      .food-card__meta {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-4);
+        font-size: var(--fs-caption);
+        color: var(--stone);
+        margin-bottom: var(--sp-4);
+      }
+
+      .food-card__meta-item {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-1);
+      }
+
+      .food-card__meta-item i {
+        font-size: 0.65rem;
+        color: var(--saffron);
+      }
+
+      .food-card__footer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: var(--sp-4);
+        border-top: 1px solid rgba(240, 235, 227, 0.6);
+      }
+
+      .food-card__price {
+        font-family: var(--font-heritage);
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+
+      .food-card__price small {
+        font-family: var(--font-modern);
+        font-size: var(--fs-caption);
+        font-weight: 400;
+        color: var(--stone);
+        margin-right: 3px;
+      }
+
+      .food-card__detail-btn {
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        color: var(--stone);
+        background: var(--sand);
+        font-size: 0.7rem;
+        transition: all var(--dur-fast);
+      }
+
+      .food-card__detail-btn:hover {
+        color: var(--saffron);
+        background: var(--saffron-mist);
+        box-shadow: var(--shadow-glow);
+      }
+
+      /* Skeleton Shimmer — matches card layout */
+      .skeleton-card {
+        background: var(--ivory);
+        border-radius: var(--radius-md);
+        overflow: hidden;
+      }
+
+      .shimmer {
+        position: relative;
+        overflow: hidden;
+        background: var(--silk);
+      }
+
+      .shimmer::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          transparent 0%,
+          rgba(255, 255, 255, 0.5) 50%,
+          transparent 100%
+        );
+        animation: shimmer 1.6s infinite;
+      }
+
+      @keyframes shimmer {
+        0% {
+          transform: translateX(100%);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+
+      .skeleton-card__img {
+        aspect-ratio: 4 / 3;
+      }
+
+      .skeleton-card__body {
+        padding: var(--sp-5);
+        display: flex;
+        flex-direction: column;
+        gap: var(--sp-3);
+      }
+
+      .skeleton-card__line {
+        height: 10px;
+        border-radius: var(--radius-sm);
+      }
+
+      .skeleton-card__line--xs {
+        width: 25%;
+      }
+      .skeleton-card__line--sm {
+        width: 45%;
+      }
+      .skeleton-card__line--md {
+        width: 70%;
+      }
+      .skeleton-card__line--lg {
+        width: 95%;
+      }
+      .skeleton-card__line--price {
+        width: 30%;
+        height: 16px;
+        margin-top: var(--sp-3);
+      }
+
+      /* ── XII. MODAL — Sophisticated Detail View ── */
+      .modal-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(17, 17, 17, 0.5);
+        backdrop-filter: blur(16px);
+        -webkit-backdrop-filter: blur(16px);
+        z-index: 1000;
+        opacity: 0;
+        visibility: hidden;
+        transition: all var(--dur-med);
+      }
+
+      .modal-overlay.is-visible {
+        opacity: 1;
+        visibility: visible;
+      }
+
+      .modal {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0.94);
+        z-index: 1010;
+        background: var(--ivory);
+        width: calc(100% - 48px);
+        max-width: 960px;
+        max-height: 92vh;
+        overflow-y: auto;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-modal);
+        opacity: 0;
+        visibility: hidden;
+        transition: all var(--dur-slow) var(--ease-expo);
+        max-height: fit-content;
+      }
+
+      .modal.is-visible {
+        opacity: 1;
+        visibility: visible;
+        transform: translate(-50%, -50%) scale(1);
+      }
+
+      .modal__grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .modal__image-side {
+        position: relative;
+        min-height: 500px;
+        border-radius: var(--radius-lg) 0 0 var(--radius-lg);
+        overflow: hidden;
+      }
+
+      .modal__image-side img {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .modal__close {
+        position: absolute;
+        top: var(--sp-4);
+        right: var(--sp-4);
+        width: 40px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--ivory);
+        border-radius: 50%;
+        color: var(--charcoal);
+        font-size: 0.8rem;
+        z-index: 2;
+        box-shadow: var(--shadow-card);
+        transition: all var(--dur-fast);
+      }
+
+      .modal__close:hover {
+        color: var(--saffron);
+        transform: rotate(90deg);
+      }
+
+      .modal__content {
+        padding: var(--sp-8);
+        display: flex;
+        flex-direction: column;
+      }
+
+      .modal__eyebrow {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-3);
+      }
+
+      .modal__title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h2);
+        font-weight: 700;
+        color: var(--charcoal);
+        line-height: 1.2;
+        margin-bottom: var(--sp-4);
+      }
+
+      .modal__story {
+        font-size: var(--fs-body);
+        color: var(--charcoal-soft);
+        line-height: 1.85;
+        margin-bottom: var(--sp-5);
+      }
+
+      /* Ingredient icons row */
+      .modal__ingredients {
+        display: flex;
+        gap: var(--sp-4);
+        padding: var(--sp-5) 0;
+        border-top: 1px solid var(--silk);
+        border-bottom: 1px solid var(--silk);
+        margin-bottom: var(--sp-5);
+      }
+
+      .modal__ingredient {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--sp-2);
+      }
+
+      .modal__ingredient-icon {
+        width: 42px;
+        height: 42px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--sand);
+        border-radius: var(--radius-sm);
+        color: var(--saffron);
+        font-size: 0.85rem;
+      }
+
+      .modal__ingredient-label {
+        font-size: var(--fs-micro);
+        color: var(--stone);
+        letter-spacing: 0.05em;
+      }
+
+      /* Pricing list */
+      .modal__prices-label {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: var(--stone);
+        margin-bottom: var(--sp-3);
+      }
+
+      .modal__prices-list {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: var(--sp-5);
+        flex-grow: 1;
+      }
+
+      .modal__price-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 0;
+        border-bottom: 1px solid var(--silk);
+        transition: padding-right var(--dur-med) var(--ease-expo);
+      }
+
+      .modal__price-row:last-child {
+        border-bottom: none;
+      }
+
+      .modal__price-row:hover {
+        padding-right: var(--sp-2);
+      }
+
+      .modal__price-size {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-3);
+        font-size: var(--fs-small);
+        color: var(--charcoal-soft);
+      }
+
+      .modal__price-size i {
+        font-size: 0.6rem;
+        color: var(--saffron);
+      }
+
+      .modal__price-cost {
+        font-family: var(--font-heritage);
+        font-size: 1.15rem;
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+
+      .modal__cta {
+        width: 100%;
+        justify-content: center;
+        padding: 16px;
+        margin-top: auto;
+      }
+
+      /* ── XIII. TESTIMONIALS ── */
+      .testimonials {
+        padding: var(--sp-11) 0;
+        background: var(--ivory);
+        position: relative;
+      }
+
+      .testimonials__header {
+        text-align: center;
+        margin-bottom: var(--sp-8);
+      }
+
+      .testimonials__eyebrow {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-3);
+      }
+
+      .testimonials__title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h2);
+        font-weight: 700;
+        color: var(--charcoal);
+      }
+
+      .testimonials__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--sp-5);
+      }
+
+      .testimonial-card {
+        background: var(--sand);
+        border-radius: var(--radius-md);
+        padding: var(--sp-7);
+        transition:
+          transform var(--dur-med) var(--ease-expo),
+          box-shadow var(--dur-med);
+      }
+
+      .testimonial-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-float);
+      }
+
+      .testimonial-card__stars {
+        display: flex;
+        gap: 3px;
+        color: var(--saffron);
+        font-size: 0.65rem;
+        margin-bottom: var(--sp-5);
+      }
+
+      .testimonial-card__quote {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h3);
+        font-style: italic;
+        color: var(--charcoal);
+        line-height: 1.7;
+        margin-bottom: var(--sp-5);
+      }
+
+      .testimonial-card__author {
+        font-size: var(--fs-small);
+        font-weight: 600;
+        color: var(--charcoal);
+      }
+
+      .testimonial-card__role {
+        font-size: var(--fs-caption);
+        color: var(--stone);
+        margin-top: 2px;
+      }
+
+      /* ── XIV. CONTACT ── */
+      .contact {
+        padding: var(--sp-11) 0;
+        position: relative;
+      }
+
+      .contact__inner {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: var(--sp-9);
+        align-items: start;
+      }
+
+      .contact__eyebrow {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.25em;
+        text-transform: uppercase;
+        color: var(--saffron);
+        margin-bottom: var(--sp-4);
+      }
+
+      .contact__heading {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h1);
+        font-weight: 700;
+        color: var(--charcoal);
+        line-height: 1.15;
+        margin-bottom: var(--sp-5);
+      }
+
+      .contact__body {
+        font-size: var(--fs-body);
+        color: var(--charcoal-soft);
+        line-height: 1.85;
+        margin-bottom: var(--sp-7);
+      }
+
+      .contact__items {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--sp-5);
+      }
+
+      .contact__item {
+        display: flex;
+        align-items: flex-start;
+        gap: var(--sp-4);
+      }
+
+      .contact__item-icon {
+        width: 44px;
+        height: 44px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--saffron-mist);
+        border-radius: var(--radius-md);
+        color: var(--saffron);
+        font-size: 0.85rem;
+      }
+
+      .contact__item-label {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+        color: var(--stone);
+        margin-bottom: 2px;
+      }
+
+      .contact__item-value {
+        font-size: var(--fs-body);
+        color: var(--charcoal);
+      }
+
+      /* Form — Floating label style */
+      .contact__form {
+        background: var(--ivory);
+        border-radius: var(--radius-lg);
+        padding: var(--sp-7);
+        box-shadow: var(--shadow-card);
+      }
+
+      .contact__form-title {
+        font-family: var(--font-heritage);
+        font-size: var(--fs-h3);
+        font-weight: 700;
+        color: var(--charcoal);
+        margin-bottom: var(--sp-6);
+      }
+
+      .form-field {
+        position: relative;
+        margin-bottom: var(--sp-5);
+      }
+
+      .form-field__input,
+      .form-field__textarea {
+        width: 100%;
+        padding: 16px 14px 8px;
+        font-size: var(--fs-body);
+        color: var(--charcoal);
+        background: var(--sand);
+        border: 1.5px solid transparent;
+        border-radius: var(--radius-sm);
+        transition:
+          border-color var(--dur-fast),
+          box-shadow var(--dur-fast);
+      }
+
+      .form-field__input:focus,
+      .form-field__textarea:focus {
+        border-color: var(--saffron);
+        box-shadow: 0 0 0 3px var(--saffron-glow);
+      }
+
+      .form-field__textarea {
+        resize: vertical;
+        min-height: 110px;
+      }
+
+      .form-field__label {
+        position: absolute;
+        top: 12px;
+        right: 14px;
+        font-size: var(--fs-small);
+        color: var(--stone);
+        pointer-events: none;
+        transition: all var(--dur-fast);
+      }
+
+      .form-field__input:focus ~ .form-field__label,
+      .form-field__input:not(:placeholder-shown) ~ .form-field__label,
+      .form-field__textarea:focus ~ .form-field__label,
+      .form-field__textarea:not(:placeholder-shown) ~ .form-field__label {
+        top: 2px;
+        font-size: var(--fs-micro);
+        color: var(--saffron);
+        font-weight: 600;
+        letter-spacing: 0.08em;
+      }
+
+      .form-submit {
+        width: 100%;
+        justify-content: center;
+        padding: 16px;
+        font-size: var(--fs-small);
+      }
+
+      /* ── XV. FOOTER — Syrian Heritage Close ── */
+      .footer {
+        background: var(--charcoal);
+        color: rgba(255, 255, 255, 0.4);
+        padding: var(--sp-9) 0 var(--sp-5);
+        position: relative;
+      }
+
+      .footer__top {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr 1fr;
+        gap: var(--sp-7);
+        padding-bottom: var(--sp-7);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      }
+
+      .footer__brand {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-3);
+        font-family: var(--font-heritage);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--ivory);
+        margin-bottom: var(--sp-4);
+      }
+
+      .footer__brand-icon {
+        width: 28px;
+        height: 28px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+      }
+
+      .footer__brand-icon::before {
+        content: "";
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        border: 1.5px solid var(--saffron);
+        transform: rotate(45deg);
+      }
+
+      .footer__brand-icon::after {
+        content: "";
+        position: absolute;
+        width: 16px;
+        height: 16px;
+        border: 1.5px solid var(--saffron);
+        opacity: 0.4;
+      }
+
+      .footer__desc {
+        font-size: var(--fs-small);
+        line-height: 1.7;
+        margin-bottom: var(--sp-5);
+        max-width: 300px;
+      }
+
+      .footer__social {
+        display: flex;
+        gap: var(--sp-3);
+      }
+
+      .footer__social-btn {
+        width: 38px;
+        height: 38px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: var(--radius-sm);
+        color: rgba(255, 255, 255, 0.4);
+        font-size: 0.85rem;
+        transition: all var(--dur-fast);
+      }
+
+      .footer__social-btn:hover {
+        border-color: var(--saffron);
+        color: var(--saffron);
+        transform: translateY(-2px);
+      }
+
+      .footer__col-title {
+        font-size: var(--fs-micro);
+        font-weight: 600;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.6);
+        margin-bottom: var(--sp-5);
+      }
+
+      .footer__col-link {
+        display: block;
+        font-size: var(--fs-small);
+        margin-bottom: var(--sp-3);
+        transition:
+          color var(--dur-fast),
+          padding-right var(--dur-med) var(--ease-expo);
+      }
+
+      .footer__col-link:hover {
+        color: var(--saffron);
+        padding-right: var(--sp-2);
+      }
+
+      .footer__bottom {
+        padding-top: var(--sp-5);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-size: var(--fs-caption);
+      }
+
+      .footer__bottom-pattern {
+        font-size: var(--fs-micro);
+        letter-spacing: 0.1em;
+        color: rgba(255, 255, 255, 0.25);
+      }
+
+      /* ── XVI. SCROLL ANIMATIONS ── */
+      .reveal {
+        opacity: 0;
+        transform: translateY(32px);
+        transition:
+          opacity var(--dur-slow) var(--ease-silk),
+          transform var(--dur-slow) var(--ease-silk);
+      }
+
+      .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .reveal--d1 {
+        transition-delay: 0.08s;
+      }
+      .reveal--d2 {
+        transition-delay: 0.16s;
+      }
+      .reveal--d3 {
+        transition-delay: 0.24s;
+      }
+      .reveal--d4 {
+        transition-delay: 0.32s;
+      }
+      .reveal--d5 {
+        transition-delay: 0.4s;
+      }
+
+      /* ── XVII. RESPONSIVE ── */
+      @media (max-width: 1024px) {
+        .hero__inner {
+          grid-template-columns: 1fr;
+          gap: var(--sp-7);
+          text-align: center;
+        }
+
+        .hero__subtitle {
+          margin: 0 auto var(--sp-7);
+        }
+        .hero__actions {
+          justify-content: center;
+        }
+        .hero__stats {
+          justify-content: center;
+        }
+
+        .hero__visual {
+          max-width: 420px;
+          margin: 0 auto;
+          order: -1;
+        }
+
+        .story__inner {
+          grid-template-columns: 1fr;
+          gap: var(--sp-7);
+        }
+
+        .story__text {
+          padding-left: 0;
+        }
+
+        .story__gallery {
+          max-width: 500px;
+          margin: 0 auto;
+        }
+
+        .values__grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .menu-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .testimonials__grid {
+          grid-template-columns: 1fr;
+          max-width: 560px;
+          margin: 0 auto;
+        }
+
+        .contact__inner {
+          grid-template-columns: 1fr;
+        }
+
+        .modal__grid {
+          grid-template-columns: 1fr;
+        }
+
+        .modal__image-side {
+          min-height: 280px;
+          border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+        }
+
+        .footer__top {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      @media (max-width: 768px) {
+        :root {
+          --header-h: 60px;
+        }
+
+        .header__nav,
+        .header__cta {
+          display: none;
+        }
+        .header__burger {
+          display: block;
+        }
+
+        .hero {
+          min-height: auto;
+          padding-top: calc(var(--header-h) + var(--sp-7));
+          padding-bottom: var(--sp-8);
+        }
+
+        .hero__image-float {
+          display: none;
+        }
+        .hero__geo-accent {
+          display: none;
+        }
+
+        .hero__actions {
+          flex-direction: column;
+          gap: var(--sp-3);
+        }
+
+        .hero__actions .btn {
+          width: 100%;
+          justify-content: center;
+        }
+
+        .hero__stats {
+          flex-direction: row;
+          flex-wrap: wrap;
+          gap: var(--sp-6);
+        }
+
+        .values__grid {
+          grid-template-columns: 1fr;
+          gap: var(--sp-4);
+        }
+
+        .value-card {
+          text-align: right;
+          display: flex;
+          align-items: center;
+          gap: var(--sp-4);
+          padding: var(--sp-5);
+        }
+
+        .value-card__icon {
+          margin: 0;
+          flex-shrink: 0;
+        }
+
+        .menu-controls {
+          flex-direction: column;
+          align-items: stretch;
+        }
+
+        .menu-tabs {
+          overflow-x: auto;
+          flex-wrap: nowrap;
+          -webkit-overflow-scrolling: touch;
+          scrollbar-width: none;
+          padding-bottom: var(--sp-2);
+        }
+
+        .menu-tabs::-webkit-scrollbar {
+          display: none;
+        }
+
+        .menu-tab {
+          white-space: nowrap;
+        }
+
+        .menu-search {
+          width: 100%;
+        }
+
+        .menu-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .story__img--tall {
+          min-height: 260px;
+        }
+
+        .modal {
+          width: calc(100% - 24px);
+          border-radius: var(--radius-md);
+        }
+
+        .modal__content {
+          padding: var(--sp-5);
+        }
+
+        .modal__ingredients {
+          flex-wrap: wrap;
+          gap: var(--sp-3);
+        }
+
+        .footer__top {
+          grid-template-columns: 1fr;
+        }
+
+        .footer__bottom {
+          flex-direction: column;
+          gap: var(--sp-2);
+          text-align: center;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .hero__stats {
+          gap: var(--sp-5);
+          justify-content: flex-start;
+          text-align: right;
+        }
+
+        .story__gallery {
+          grid-template-columns: 1fr;
+        }
+
+        .story__img--tall {
+          grid-row: auto;
+          min-height: auto;
+          aspect-ratio: 4 / 3;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- ====== PRELOADER ====== -->
+    <div class="preloader" id="preloader">
+      <img   class="preloader__brand"
+              width="100"
+              src="{% static 'images/logo.png' %}"
+              loading="eager"
+              decoding="async">
+      <div class="preloader__tagline">مندي تنور و حطب</div>
+      <div class="preloader__bar"></div>
+    </div>
+
+    <!-- ====== HEADER ====== -->
+    <header class="header" id="header">
+      <div class="container header__inner">
+        <a href="#" class="header__logo">
+          <img src='{% static "images/logo.png" %}'  width="60px" alt="">
+          مندي تنور و حطب
+        </a>
+        <nav class="header__nav" id="mainNav">
+          <a href="#hero" class="header__link is-active">الرئيسية</a>
+          <a href="#story" class="header__link">حكايتنا</a>
+          <a href="#menu" class="header__link">القائمة</a>
+          <a href="#voices" class="header__link">ضيوفنا</a>
+          <a href="#contact" class="header__link">تواصل</a>
+        </nav>
+        <a href="#menu" class="header__cta">القائمة</a>
+        <button class="header__burger" id="burgerBtn" aria-label="فتح القائمة">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ====== MOBILE DRAWER ====== -->
+    <div class="drawer-overlay" id="drawerOverlay"></div>
+    <nav class="drawer" id="drawer">
+      <div class="drawer__links">
+        <a href="#hero" class="drawer__link">الرئيسية</a>
+        <a href="#story" class="drawer__link">حكايتنا</a>
+        <a href="#menu" class="drawer__link">القائمة</a>
+        <a href="#voices" class="drawer__link">ضيوفنا</a>
+        <a href="#contact" class="drawer__link">تواصل</a>
+      </div>
+      <div class="drawer__bottom">
+        <p class="drawer__bottom-text">
+          مطعم مندي تنور و حطب<br />طريق الحرير<br />دمشق &mdash; منذ 1995
+        </p>
+      </div>
+    </nav>
+
+    <!-- ====== HERO ====== -->
+    <section class="hero pattern-bg" id="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">
+            <i class="fa-solid fa-diamond"></i>
+            مطعم مندي تنور و حطب &mdash; منذ 1995
+            <i class="fa-solid fa-diamond"></i>
+          </p>
+          <h1 class="hero__title">
+            تذوّق<br />
+            <em>تراث</em> الحرير
+          </h1>
+          <p class="hero__subtitle">
+            على امتداد طريق الحرير، حملت القوافل التوابل والنكهات. اليوم نحيي
+            هذا الإرث في كل طبق نقدّمه، بصبر الحرفيين وشغف الأجداد.
+          </p>
+          <div class="hero__actions">
+            <a href="#menu" class="btn btn--saffron">
+              استكشف القائمة
+              <i class="fa-solid fa-arrow-left"></i>
+            </a>
+            <a href="#story" class="btn btn--ghost">اقرأ حكايتنا</a>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <div class="hero__stat-num">28+</div>
+              <div class="hero__stat-label">عاما من الإرث</div>
+            </div>
+            <div>
+              <div class="hero__stat-num">50K</div>
+              <div class="hero__stat-label">ضيف سعيد</div>
+            </div>
+            <div>
+              <div class="hero__stat-num">80+</div>
+              <div class="hero__stat-label">صنفا مميزا</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__geo-accent"></div>
+          <img
+            src='{% static "images/slider-mobile-04.webp" %}'
+            style="transform: scaleX(-1)"
+            alt="مندي تقليدي"
+            class="hero__image-main priority"
+            
+          />
+          <img src='{% static "images/slider-mobile-01.webp" %}' alt="دجاج مندي" class="hero__image-float priority" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== STORY — Damascene Editorial ====== -->
+    <section class="story pattern-bg" id="story">
+      <div class="container story__inner">
+        <div class="story__gallery reveal">
+          <img
+            src='{% static "images/slider-02.webp" %}'
+            alt="لحم مشوي"
+            class="story__img story__img--tall deferred"
+          />
+          <img
+            src='{% static "images/slider-05.webp" %}'
+            alt="دجاج"
+            class="story__img story__img--top deferred"
+          />
+          <img
+            src='{% static "images/slider-03.webp" %}'
+            alt="حنيذ"
+            class="story__img story__img--bottom deferred"
+          />
+        </div>
+        <div class="story__text">
+          <p class="story__eyebrow reveal">حكايتنا</p>
+          <h2 class="story__heading reveal reveal--d1">
+            من دمشق<br />إلى <em>مائدتكم</em>
+          </h2>
+          <div class="damascene-divider reveal reveal--d2">
+            <span class="damascene-divider__line"></span>
+            <span class="damascene-divider__dot"></span>
+            <span class="damascene-divider__line"></span>
+          </div>
+          <p class="story__body reveal reveal--d2">
+            بدأت رحلتنا عام 1995 من تنور صغير في حي قديم دمشق. كان الحلم
+            بسيطا: أن نقدّم مندي يُعيد للناس طعم الأصالة. اليوم، وبعد أكثر من
+            ربع قرن، ما زلنا نُشعل الحطب بنفس الشغف.
+          </p>
+          <p class="story__body reveal reveal--d3">
+            نؤمن أن الطبخ الحقيقي فنّ لا يُستعجل. كل طبق يُطهى ببطء، على نار
+            هادئة، ليحمل في كل لقمة حكاية أجيال من الحرفية والإتقان.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== VALUES — Silk Road ====== -->
+    <section class="values pattern-bg--light" id="values">
+      <div class="container">
+        <div class="values__header reveal">
+          <p class="values__eyebrow">لماذا نحن</p>
+          <h2 class="values__title">قيمنا على طريق الحرير</h2>
+          <div class="damascene-divider damascene-divider--center">
+            <span class="damascene-divider__line"></span>
+            <span class="damascene-divider__dot"></span>
+            <span class="damascene-divider__line"></span>
+          </div>
+        </div>
+        <div class="values__grid">
+          <div class="value-card reveal">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-fire-flame-curved"></i>
+            </div>
+            <div>
+              <h3 class="value-card__title">طبخ على الحطب</h3>
+              <p class="value-card__desc">
+                نكهة مدخنة أصيلة بالطريقة التقليدية العريقة
+              </p>
+            </div>
+          </div>
+          <div class="value-card reveal reveal--d1">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-seedling"></i>
+            </div>
+            <div>
+              <h3 class="value-card__title">مكونات طازجة</h3>
+              <p class="value-card__desc">
+                مصادر موثوقة ومختارة يوميا بعناية فائقة
+              </p>
+            </div>
+          </div>
+          <div class="value-card reveal reveal--d2">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+              <h3 class="value-card__title">توصيل سريع</h3>
+              <p class="value-card__desc">
+                نحافظ على حرارة وجودة كل طبق حتى بابك
+              </p>
+            </div>
+          </div>
+          <div class="value-card reveal reveal--d3">
+            <div class="value-card__icon">
+              <i class="fa-solid fa-mosque"></i>
+            </div>
+            <div>
+              <h3 class="value-card__title">أجواء دمشقية</h3>
+              <p class="value-card__desc">قاعات خاصة بلمسات من التراث الشامي</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== MENU ====== -->
+    <section class="menu-section pattern-bg" id="menu">
+      <div class="container">
+        <div class="menu-section__header reveal">
+          <p class="menu-section__eyebrow">القائمة</p>
+          <h2 class="menu-section__title">أطباق طريق الحرير</h2>
+          <div class="damascene-divider damascene-divider--center">
+            <span class="damascene-divider__line"></span>
+            <span class="damascene-divider__dot"></span>
+            <span class="damascene-divider__line"></span>
+          </div>
+          <p class="menu-section__subtitle">
+            تشكيلة من أشهى الأطباق، محضّرة بصبر وإتقان على يد أمهر الطهاة
+          </p>
+        </div>
+
+        <div class="menu-controls reveal">
+          <div class="menu-tabs" id="menuTabs">
+            
+          </div>
+          <div class="menu-search">
+            <i class="fa-solid fa-magnifying-glass menu-search__icon"></i>
+            <input
+              type="text"
+              class="menu-search__input"
+              id="searchInput"
+              placeholder="ابحث في الاطباق..."
+            />
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- Skeleton Loaders -->
+          <div class="skeleton-card">
+            <div class="shimmer skeleton-card__img"></div>
+            <div class="skeleton-card__body">
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--xs"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--sm"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--lg"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--md"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--price"
+              ></div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="shimmer skeleton-card__img"></div>
+            <div class="skeleton-card__body">
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--xs"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--sm"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--lg"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--md"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--price"
+              ></div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="shimmer skeleton-card__img"></div>
+            <div class="skeleton-card__body">
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--xs"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--sm"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--lg"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--md"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--price"
+              ></div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="shimmer skeleton-card__img"></div>
+            <div class="skeleton-card__body">
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--xs"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--sm"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--lg"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--md"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--price"
+              ></div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="shimmer skeleton-card__img"></div>
+            <div class="skeleton-card__body">
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--xs"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--sm"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--lg"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--md"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--price"
+              ></div>
+            </div>
+          </div>
+          <div class="skeleton-card">
+            <div class="shimmer skeleton-card__img"></div>
+            <div class="skeleton-card__body">
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--xs"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--sm"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--lg"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--md"
+              ></div>
+              <div
+                class="shimmer skeleton-card__line skeleton-card__line--price"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section class="testimonials pattern-bg--light" id="voices">
+      <div class="container">
+        <div class="testimonials__header reveal">
+          <p class="testimonials__eyebrow">ضيوفنا يتحدثون</p>
+          <h2 class="testimonials__title">كلمات تسعدنا</h2>
+          <div class="damascene-divider damascene-divider--center">
+            <span class="damascene-divider__line"></span>
+            <span class="damascene-divider__dot"></span>
+            <span class="damascene-divider__line"></span>
+          </div>
+        </div>
+        <div class="testimonials__grid">
+          <div class="testimonial-card reveal">
+            <div class="testimonial-card__stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-card__quote">
+              "تجربة استثنائية بكل المقاييس. المندي هنا يُعيدك إلى طعم البيوت
+              القديمة في الشام. مكان لا يُنسى."
+            </p>
+            <div class="testimonial-card__author">محمد بكر صافي</div>
+            <div class="testimonial-card__role">ضيف دائم</div>
+          </div>
+          <div class="testimonial-card reveal reveal--d1">
+            <div class="testimonial-card__stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-card__quote">
+              "الأرز مطبوخ بإتقان واللحم يذوب في الفم. كل زيارة تؤكد أن هذا
+              المكان يستحق كل ريال."
+            </p>
+            <div class="testimonial-card__author">أحمد رامي</div>
+            <div class="testimonial-card__role">ناقد طعام</div>
+          </div>
+          <div class="testimonial-card reveal reveal--d2">
+            <div class="testimonial-card__stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i
+              ><i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-card__quote">
+              "الجودة والأجواء الدمشقية في مستوى لا يُضاهى. تفاصيل صغيرة تصنع
+              فرقا كبيرا عن أي مطعم آخر."
+            </p>
+            <div class="testimonial-card__author">فهد خولي</div>
+            <div class="testimonial-card__role">محبّ للمطبخ الشامي</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== CONTACT ====== -->
+    <section class="contact pattern-bg" id="contact">
+      <div class="container contact__inner">
+        <div class="reveal">
+          <p class="contact__eyebrow">تابعونا وتواصلوا معنا</p>
+          <h2 class="contact__heading">من نحن<br />وفروعنا</h2>
+
+          <div class="damascene-divider">
+            <span class="damascene-divider__line"></span>
+            <span class="damascene-divider__dot"></span>
+            <span class="damascene-divider__line"></span>
+          </div>
+
+          <p class="contact__body">
+            نقدم أشهى الأطباق العربية التقليدية، من المندي إلى الكبة والمأكولات المشوية على الحطب،
+            بلمسة أصيلة تجمع بين الطعم الرائع والجودة العالية.
+          </p>
+
+          <div class="contact__items">
+
+            <!-- Branches -->
+            <div class="contact__item">
+              <div class="contact__item-icon">
+                <i class="fa-solid fa-store"></i>
+              </div>
+              <div>
+                <div class="contact__item-label">الفروع</div>
+
+                <div class="contact__item-value">
+                  <strong>الفرع الأول</strong><br>
+                  ميدان جزماتية - قبل جامع الصحابة<br>
+                  0981237131 / 0118840744<br>
+                  0938026248 / 0118819828
+                </div>
+
+                <div class="contact__item-value" style="margin-top:10px;">
+                  <strong>الفرع الثاني</strong><br>
+                  قدسيا - طريق الجمعيات - بعد مقسم الهاتف<br>
+                  0982601040 / 0113232240<br>
+                  0982601030 / 0113232040
+                </div>
+
+                <div class="contact__item-value" style="margin-top:10px;">
+                  <strong>الفرع الثالث</strong><br>
+                  مزة - شيخ سعد - مقابل بنايات ال 14 بناء الجبان<br>
+                  0958973785 / 0116629555<br>
+                  0958973786 / 0116629666
+                </div>
+              </div>
+            </div>
+
+
+
+          </div>
+        </div>
+          <div class="contact__form reveal reveal--d2" id="contactForm">
+            <!-- Complaints -->
+            <div class="contact__item">
+              <div class="contact__item-icon">
+                <i class="fa-solid fa-user-shield"></i>
+              </div>
+              <div>
+                <div class="contact__item-label">شكاوي الإدارة</div>
+                <div class="contact__item-value">
+                  السيد أبو وليد<br>
+                  <span dir="ltr">+963 981-237-131</span><br>
+                  tanoorhatab@gmail.com
+                </div>
+              </div>
+            </div>
+            <br>
+            <!-- Working hours -->
+            <div class="contact__item">
+              <div class="contact__item-icon">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div>
+                <div class="contact__item-label">أوقات العمل</div>
+                <div class="contact__item-value">
+                  كل أيام الأسبوع<br>
+                  من 12:00 PM حتى 2:00 AM
+                </div>
+              </div>
+            </div>
+            <br>
+            <!-- Social / Follow -->
+            <div class="contact__item">
+              <div class="contact__item-icon">
+                <i class="fa-solid fa-hashtag"></i>
+              </div>
+              <div>
+                <div class="contact__item-label">تابعونا</div>
+                <div class="contact__item-value">
+                 على السوشال ميديا<br>
+                  Instagram / Facebook / TikTok
+                </div>
+              </div>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <!-- ====== FOOTER ====== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div>
+            <div class="footer__brand">
+              <span class="footer__brand-icon"></span>
+              المندي
+            </div>
+            <p class="footer__desc">
+              نحتفي بإرث الطبخ الشامي على طريق الحرير منذ عام 1995. كل طبق يروي
+              حكاية أصالة وشغف.
+            </p>
+              <div class="footer__social">
+                
+                <a href="https://www.facebook.com/TanorwHatab" class="footer__social-btn" aria-label="Facebook" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="https://www.instagram.com/tanorhatab" class="footer__social-btn" aria-label="Instagram" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="https://wa.me/963981237131" class="footer__social-btn" aria-label="WhatsApp" target="_blank" rel="noopener">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </a>
+
+              </div>
+          </div>
+          <div>
+            <h4 class="footer__col-title">استكشف</h4>
+            <a href="#hero" class="footer__col-link">الرئيسية</a>
+            <a href="#story" class="footer__col-link">حكايتنا</a>
+            <a href="#menu" class="footer__col-link">القائمة</a>
+            <a href="#contact" class="footer__col-link">تواصل</a>
+          </div>
+          <div>
+            <h4 class="footer__col-title">القائمة</h4>
+
+            <a href="#menu" class="footer__col-link" data-cat="Main Dishes">
+              الأطباق الرئيسية
+            </a>
+
+            <a href="#menu" class="footer__col-link" data-cat="Hot Appetizers">
+              مقبلات ساخنة
+            </a>
+
+            <a href="#menu" class="footer__col-link" data-cat="Cold Appetizers">
+              مقبلات باردة
+            </a>
+          </div>
+          <div>
+            <h4 class="footer__col-title">الخدمات</h4>
+            <a href="#" class="footer__col-link">حجز طاولات</a>
+            <a href="#" class="footer__col-link">توصيل منزلي</a>
+            <a href="#" class="footer__col-link">تموين مناسبات</a>
+            <a href="#" class="footer__col-link">قاعات دمشقية</a>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>جميع الحقوق محفوظة &copy; 2026 مندي تنور و حطب</span>
+          <span class="footer__bottom-pattern"
+            >صُنع بحرفية على طريق الحرير</span
+          >
+        </div>
+      </div>
+    </footer>
+
+    <!-- ====== MODAL ====== -->
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal" id="modal">
+      <div class="modal__grid" id="modalGrid"></div>
+    </div>
+
+    <!-- ====== JAVASCRIPT ====== -->
+    <script>
+    const BASE_URL = "http://127.0.0.1:8000";
+
+    /* ==========================================================================
+    SILK ROAD MODERNISM — Application Logic (API version)
+    ========================================================================== */
+
+    /* ── DOM REFS ── */
+    const $ = (id) => document.getElementById(id);
+    const refs = {
+      preloader: $("preloader"),
+      header: $("header"),
+      burgerBtn: $("burgerBtn"),
+      drawer: $("drawer"),
+      drawerOverlay: $("drawerOverlay"),
+      menuGrid: $("menuGrid"),
+      menuTabs: $("menuTabs"),
+      searchInput: $("searchInput"),
+      modalOverlay: $("modalOverlay"),
+      modal: $("modal"),
+      modalGrid: $("modalGrid"),
+      contactForm: $("contactForm"),
+    };
+
+    let activeCat = "all";
+    let searchQuery = "";
+    let DISHES = [];
+    let CATEGORIES = [];
+
+    /* ── HELPERS ── */
+    function normalizeText(value) {
+      return (value ?? "").toString().trim().toLowerCase();
+    }
+
+    function getDishDescription(dish) {
+      return dish.description || dish.desc || "";
+    }
+
+    function getDishCategory(dish) {
+      return dish.category || dish.catLabel || "";
+    }
+
+    function getDishTag(dish) {
+      return dish.food_day || dish.tag || "";
+    }
+
+    function getDishPrices(dish) {
+      const prices = [];
+
+      if (dish.price !== null && dish.price !== undefined && dish.price !== "") {
+        prices.push({ size: "عادي", price: dish.price });
+      }
+
+      const sizeMap = [
+        ["nopeople1", "1-2"],
+        ["nopeople2", "3-4"],
+        ["nopeople3", "4-5"],
+        ["nopeople4", "5-6"],
+        ["nopeople5_6", "5-6"],
+        ["nopeople7_8", "7-8"],
+      ];
+
+      sizeMap.forEach(([key, label]) => {
+        const value = dish[key];
+        if (value !== null && value !== undefined && value !== "") {
+          prices.push({ size: label, price: value });
+        }
+      });
+
+      return prices;
+    }
+
+    function getFirstPrice(dish) {
+      const prices = getDishPrices(dish);
+      return prices.length ? prices[0].price : "—";
+    }
+
+    function getImageUrl(url) {
+      if (!url) return "";
+      if (url.startsWith("http")) return url;
+      if (url.startsWith("/")) return window.location.origin + url;
+      return url;
+    }
+
+    async function loadMenuData() {
+      try {
+        const res = await fetch("/api/");
+        if (!res.ok) throw new Error("API request failed");
+
+        const data = await res.json();
+        DISHES = data.products || [];
+        CATEGORIES = data.categories || [];
+
+        renderCategoryTabs();
+        renderMenu();
+      } catch (err) {
+        console.error("Failed to load API data:", err);
+        refs.menuGrid.innerHTML = `
+          <div class="menu-empty">
+            <div class="menu-empty__icon"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <p class="menu-empty__text">تعذر تحميل البيانات من السيرفر</p>
+          </div>
+        `;
+      }
+    }
+    const CATEGORY_TRANSLATIONS = {
+      "Cold Appetizers": "المقبلات الباردة",
+      "Hot Appetizers": "المقبلات الساخنة",
+      "Main Dishes": "الأطباق الرئيسية",
+    };
+
+    function renderCategoryTabs() {
+      if (!refs.menuTabs) return;
+
+      const existingActive = refs.menuTabs.querySelector(".menu-tab.is-active");
+      const activeText = existingActive ? existingActive.textContent.trim() : null;
+
+      const tabsHtml = [
+        `<button class="menu-tab ${activeCat === "all" ? "is-active" : ""}" data-cat="all">الكل</button>`,
+        ...CATEGORIES.map((cat) => {
+          const isActive =
+            activeCat === cat.name || (activeText && activeText === cat.name);
+          return `<button class="menu-tab ${isActive ? "is-active" : ""}" data-cat="${cat.name}">${CATEGORY_TRANSLATIONS[cat.name] || cat.name}</button>`;
+        }),
+      ].join("");
+
+      refs.menuTabs.innerHTML = tabsHtml;
+    }
+
+    /* ── PRELOADER ── */
+      document.addEventListener("DOMContentLoaded", () => {
+
+          setTimeout(() => {
+
+              refs.preloader.classList.add("is-hidden");
+
+              animateHero();
+
+              loadMenuData();
+
+          }, 4000);
+
+      });
+      
+      function loadImage(img) {
+        return new Promise((resolve) => {
+          const temp = new Image();
+          temp.src = img.dataset.src;
+
+          temp.onload = () => {
+            img.src = temp.src;
+            resolve();
+          };
+        });
+      }
+
+      async function loadSequentially() {
+        const images = document.querySelectorAll(".deferred");
+
+        for (const img of images) {
+          await loadImage(img); // 👈 هذا يفرض الترتيب الحقيقي
+        }
+      }
+
+      // شغّل بعد ما الصفحة تخلص تحميل أول صورتين
+      window.addEventListener("load", () => {
+        loadSequentially();
+      });
+
+    /* ── HERO ENTRANCE ANIMATION ── */
+    function animateHero() {
+      const elements = [
+        document.querySelector(".hero__eyebrow"),
+        document.querySelector(".hero__title"),
+        document.querySelector(".hero__subtitle"),
+        document.querySelector(".hero__actions"),
+        document.querySelector(".hero__visual"),
+        document.querySelector(".hero__stats"),
+      ];
+
+      elements.forEach((el, i) => {
+        if (!el) return;
+        setTimeout(() => {
+          el.style.transition = `opacity 0.9s var(--ease-expo), transform 0.9s var(--ease-expo)`;
+          el.style.opacity = "1";
+          el.style.transform = "translateY(0)";
+        }, 150 + i * 150);
+      });
+    }
+
+    /* ── STICKY HEADER ── */
+    window.addEventListener(
+      "scroll",
+      () => {
+        refs.header.classList.toggle("is-scrolled", window.scrollY > 50);
+        updateNav();
+      },
+      { passive: true }
+    );
+
+    /* ── ACTIVE NAV TRACKING ── */
+    const navSections = ["hero", "story", "menu", "voices", "contact"];
+
+    function updateNav() {
+      let current = "";
+      navSections.forEach((id) => {
+        const sec = document.getElementById(id);
+        if (sec && window.scrollY >= sec.offsetTop - 160) current = id;
+      });
+      document.querySelectorAll(".header__link").forEach((link) => {
+        link.classList.toggle(
+          "is-active",
+          link.getAttribute("href") === "#" + current
+        );
+      });
+    }
+
+    window.addEventListener("scroll", updateNav, { passive: true });
+
+    /* ── MOBILE DRAWER ── */
+    function toggleDrawer(open) {
+      refs.drawer.classList.toggle("is-open", open);
+      refs.drawerOverlay.classList.toggle("is-visible", open);
+      refs.burgerBtn.classList.toggle("is-active", open);
+      document.body.style.overflow = open ? "hidden" : "";
+    }
+
+    refs.burgerBtn.addEventListener("click", () => {
+      toggleDrawer(!refs.drawer.classList.contains("is-open"));
+    });
+
+    refs.drawerOverlay.addEventListener("click", () => toggleDrawer(false));
+
+    document.querySelectorAll(".drawer__link").forEach((link) => {
+      link.addEventListener("click", () => toggleDrawer(false));
+    });
+
+    /* ── SMOOTH SCROLL ── */
+    document.querySelectorAll('a[href^="#"]').forEach((a) => {
+      a.addEventListener("click", (e) => {
+        e.preventDefault();
+        const target = document.querySelector(a.getAttribute("href"));
+        if (target) {
+          window.scrollTo({ top: target.offsetTop - 80, behavior: "smooth" });
+        }
+      });
+    });
+
+    /* ── MENU RENDERING ── */
+    function renderMenu() {
+      const filtered = DISHES.filter((d) => {
+        const cat = getDishCategory(d);
+        const desc = getDishDescription(d);
+        const tag = getDishTag(d);
+
+        const catOk = activeCat === "all" || cat === activeCat;
+        const search = normalizeText(searchQuery);
+        const searchOk =
+          !search ||
+          normalizeText(d.name).includes(search) ||
+          normalizeText(desc).includes(search) ||
+          normalizeText(cat).includes(search) ||
+          normalizeText(tag).includes(search);
+
+        return catOk && searchOk;
+      });
+
+      refs.menuGrid.innerHTML = "";
+
+      if (!filtered.length) {
+        refs.menuGrid.innerHTML = `
+          <div class="menu-empty">
+            <div class="menu-empty__icon"><i class="fa-solid fa-plate-wheat"></i></div>
+            <p class="menu-empty__text">لم نجد اطباقا مطابقة لبحثك</p>
+          </div>
+        `;
+        return;
+      }
+      filtered.forEach((dish, i) => {
+        const prices = getDishPrices(dish);
+        const firstPrice = getFirstPrice(dish);
+        const tag = getDishTag(dish);
+        const desc = getDishDescription(dish);
+        const cat = getDishCategory(dish);
+        const img = getImageUrl(dish.image);
+
+        const card = document.createElement("div");
+        card.className = "food-card reveal";
+        card.style.transitionDelay = `0s`;
+        card.dataset.id = dish.id;
+
+        card.innerHTML = `
+          <div class="food-card__visual">
+            <img src="${BASE_URL + dish.image}" alt="${dish.name}" loading="lazy">
+            <div class="food-card__steam"></div>
+            ${tag ? `<span class="food-card__tag">${tag}</span>` : ""}
+          </div>
+
+          <div class="food-card__body">
+            <div class="food-card__category">${CATEGORY_TRANSLATIONS[dish.category] || dish.category}</div>
+            <h3 class="food-card__name">${dish.name}</h3>
+            <p class="food-card__desc">${desc}</p>
+
+            <div class="food-card__footer">
+              <div class="food-card__price">
+                ${firstPrice ? Number(firstPrice).toLocaleString('en-US') : ''} <small>ل.س</small>
+              </div>
+              <button class="food-card__detail-btn" aria-label="تفاصيل الطبق">
+                <i class="fa-solid fa-arrow-left"></i>
+              </button>
+            </div>
+          </div>
+        `;
+
+        refs.menuGrid.appendChild(card);
+      });
+
+      initReveal();
+    }
+
+    /* ── FILTER TABS ── */
+    refs.menuTabs.addEventListener("click", (e) => {
+      const tab = e.target.closest(".menu-tab");
+      if (!tab) return;
+
+      document
+        .querySelectorAll(".menu-tab")
+        .forEach((t) => t.classList.remove("is-active"));
+
+      tab.classList.add("is-active");
+      activeCat = tab.dataset.cat;
+      renderMenu();
+    });
+
+    /* ── SEARCH with debounce ── */
+    let searchTimer;
+    refs.searchInput.addEventListener("input", (e) => {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(() => {
+        searchQuery = e.target.value.trim();
+        renderMenu();
+      }, 250);
+    });
+
+    /* ── MODAL ── */
+    function openModal(id) {
+      const dish = DISHES.find((d) => d.id === id);
+      if (!dish) return;
+
+      const prices = getDishPrices(dish);
+      const desc = getDishDescription(dish);
+      const tag = getDishTag(dish);
+      const cat = getDishCategory(dish);
+      const img = getImageUrl(dish.image);
+
+      refs.modalGrid.innerHTML = `
+        <div class="modal__image-side">
+          <img src="${BASE_URL + dish.image}" alt="${dish.name}">
+          <button class="modal__close" id="modalCloseBtn" aria-label="اغلاق">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <div class="modal__content">
+          <p class="modal__eyebrow">${CATEGORY_TRANSLATIONS[dish.category] || dish.category}${tag ? " &mdash; " + tag : ""}</p>
+          <h2 class="modal__title">${dish.name}</h2>
+          <p class="modal__story">${desc || ""}</p>
+
+          ${
+            prices.length
+              ? `
+            <p class="modal__prices-label">الأحجام والأسعار</p>
+            <div class="modal__prices-list">
+              ${prices
+                .map(
+                  (p) => `
+                    <div class="modal__price-row">
+                      <span class="modal__price-size">
+                        <i class="fa-solid fa-circle-check"></i> عدد الاشخاص: ${p.size} 
+                      </span>
+                      <span class="modal__price-cost">
+                        ${p.price ? Number(p.price).toLocaleString('en-US') : ''} ل.س
+                      </span>
+                    </div>
+                  `
+                )
+                .join("")}
+            </div>
+          `
+              : ""
+          }
+
+          <button class="btn btn--saffron modal__cta" onclick="closeModal()">
+            <i class="fa-solid fa-bag-shopping"></i>
+            اطلب الآن
+          </button>
+        </div>
+      `;
+
+      refs.modalOverlay.classList.add("is-visible");
+      refs.modal.classList.add("is-visible");
+      document.body.style.overflow = "hidden";
+
+      $("modalCloseBtn").addEventListener("click", closeModal);
+    }
+
+    function closeModal() {
+      refs.modalOverlay.classList.remove("is-visible");
+      refs.modal.classList.remove("is-visible");
+      document.body.style.overflow = "";
+    }
+
+    refs.modalOverlay.addEventListener("click", closeModal);
+
+    refs.menuGrid.addEventListener("click", (e) => {
+      const card = e.target.closest(".food-card");
+      if (!card) return;
+      openModal(parseInt(card.dataset.id, 10));
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        closeModal();
+        toggleDrawer(false);
+      }
+    });
+
+    /* ── INTERSECTION OBSERVER — Scroll Reveal ── */
+    function initReveal() {
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.06, rootMargin: "0px 0px -50px 0px" }
+      );
+
+      document.querySelectorAll(".reveal:not(.is-visible)").forEach((el) => {
+        observer.observe(el);
+      });
+    }
+
+    initReveal();
+
+    /* ── CONTACT FORM ── */
+    if (refs.contactForm) {
+      refs.contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const btn = refs.contactForm.querySelector(".form-submit");
+        const original = btn.innerHTML;
+        btn.innerHTML = '<i class="fa-solid fa-check"></i> تم الارسال بنجاح';
+        btn.style.background = "#2D6A4F";
+        btn.style.boxShadow = "0 0 0 4px rgba(45, 106, 79, 0.2)";
+
+        setTimeout(() => {
+          btn.innerHTML = original;
+          btn.style.background = "";
+          btn.style.boxShadow = "";
+          refs.contactForm.reset();
+        }, 2800);
+      });
+    }
+  </script>
+  </body>
+</html>
